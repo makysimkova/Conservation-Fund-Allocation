@@ -36,6 +36,11 @@ The repository includes the data and code used to reproduce the funding-allocati
 
 The graph illustrates an uneven distribution of funding, with mammals and birds receiving substantially more funding than several less charismatic groups, including fungi and algae. This pattern provides context for the discussion of charisma, taxonomic bias, and fairness in conservation prioritisation.
 
+
+![Conservation funding by taxonomic group](graph_money_allocation.png)
+
+*Figure 1. Total conservation funding by taxonomic group, 1992–2016.*
+
 ## Repository contents
 
 The repository contains the written project, the funding dataset, the R script used to create the graph, and an additional dataset containing taxonomic-group information.
